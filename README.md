@@ -28,5 +28,4 @@ Pilot automatic approval for low-risk tickets and keep manual review for the res
 - [User stories](docs/user_stories.md)
 - [SQL queries](sql/analysis.sql)
 
-## Run it
-`python run_analysis.py` (Python 3, no extra packages)
+
